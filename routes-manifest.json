@@ -13,12 +13,12 @@
         "/static/js/lib-polyfill.999f9572ab.js",
         "/static/js/lib-react.e012a640fe.js",
         "/static/js/lib-router.3a85c36195.js",
-        "/static/js/554.fcd9c6d87b.js",
-        "/static/css/main.5a96595fdd.css",
+        "/static/js/554.37f6554880.js",
+        "/static/css/main.fdce48fe9c.css",
         "/static/js/main.f16a9cf5ad.js"
       ],
       "referenceCssAssets": [
-        "/static/css/main.5a96595fdd.css"
+        "/static/css/main.fdce48fe9c.css"
       ]
     },
     "page": {
@@ -30,7 +30,7 @@
       "assets": [
         "/static/js/lib-polyfill.999f9572ab.js",
         "/static/js/async/388.f938777e3b.js",
-        "/static/js/async/page.8bef8a6d68.js"
+        "/static/js/async/page.c947f99674.js"
       ],
       "referenceCssAssets": []
     }
